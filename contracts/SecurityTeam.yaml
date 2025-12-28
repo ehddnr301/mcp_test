@@ -1,0 +1,35 @@
+header:
+  id: FD-001
+  version: '1.0'
+  status: Active
+partners:
+  provider: SecurityTeam
+  consumer: FraudAnalysisDept
+dataset:
+  name: FraudDetection
+  type: transactional
+  schema_fields:
+  - name: transaction_id
+    type: string
+    description: Unique identifier for each transaction.
+  - name: user_id
+    type: string
+    description: Unique identifier for each user.
+  - name: transaction_amount
+    type: float
+    description: The amount of the transaction.
+  - name: transaction_date
+    type: datetime
+    description: The date and time when the transaction occurred.
+  - name: location
+    type: string
+    description: The location where the transaction took place.
+  - name: is_fraud
+    type: boolean
+    description: Indicator of whether the transaction is fraudulent.
+quality:
+  sla: 99.9%
+  freshness: 24 hours
+  null_check: []
+security:
+  classification: confidential

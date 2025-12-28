@@ -1,0 +1,1 @@
+@open-data-contract-standard 를 매우 상세하게 참고해서 @fetch_data.py 를 통해 조회한 데이터를 @data 에 저장했는데 odcs의 모든 요소에 대해 yaml파일을 작성하도록 돕는 mcp를 만들고 싶은데 계획을 매우 상세하게 작성해줘
